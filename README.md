@@ -1,3 +1,6 @@
+### 👤 Project Identity & Migration
+This repository is a professional migration of my original work. All commits and development history under the username **P2019SARAKATSANIS** (academic account) belong to me, the current profile owner (**Master Rogger Rogger**).
+
 # The-AgroTips-Project
 AgroTips is the idea of a system that collects data from the environment of a greenhouse tomato plant and analyzes it. After the data are analyzed, an email is formed based on the diagnosis made from the analysis and sent to the user. This procedure happens every five hours except if the user prefers another time window.
 
